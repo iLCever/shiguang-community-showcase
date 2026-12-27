@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="488" viewBox="0 0 1176 488" role="img" aria-labelledby="t d">
+  <title id="t">食光社区的本地系统架构</title>
+  <desc id="d">React 页面通过 HTTP 请求访问 Spring Boot。服务端校验登录身份、资源归属和社区授权。饮食记录、推荐和社区服务通过 MyBatis-Plus 读写 MySQL，Flyway 负责结构迁移。</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#0a193b"/><stop offset="1" stop-color="#132e57"/>
+    </linearGradient>
+    <path id="twinkle" d="M-2 -8H2V-2H8V2H2V8H-2V2H-8V-2H-2Z"/>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path fill="#85b5f3" d="M0 0L6 3L0 6Z"/></marker>
+    <style>
+      text { font-family:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; fill:#fbf7e7 }
+      .cap { font-weight:700; font-size:18px; letter-spacing:2px; fill:#ffcc78 }
+      .role { font-size:26px; font-weight:700 }
+      .sub { font-size:21px; fill:#c1d7f5 }
+      .meta { font-size:21px; font-weight:500; fill:#bfdafc }
+      .layer { fill:#10254a; stroke:#39577f; stroke-width:1.6 }
+      .accent { fill:#96d7e7 }
+    </style>
+  </defs>
+  <rect width="1176" height="488" fill="url(#night)" rx="20"/>
+  <g fill="#fecd72"><use href="#twinkle" x="48" y="46"/><use href="#twinkle" x="1097" y="42"/></g>
+  <g fill="#96badc"><rect x="1061" y="51" width="5" height="5"/><rect x="1126" y="28" width="5" height="5"/></g>
+  <text x="72" y="53" class="cap">SHIGUANG  /  LOCAL ARCHITECTURE</text>
+  <text x="1019" y="53" text-anchor="end" class="meta">React 19  ·  Ant Design 5  ·  ECharts</text>
+  <g class="layer">
+    <rect x="36" y="82" width="350" height="99" rx="12"/>
+    <rect x="413" y="82" width="350" height="99" rx="12"/>
+    <rect x="790" y="82" width="350" height="99" rx="12"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="211" y="124" class="role">居民</text>
+    <text x="211" y="159" class="sub">饮食日记 · 趋势 · 推荐</text>
+    <text x="588" y="124" class="role">社区管理员</text>
+    <text x="588" y="159" class="sub">内容发布 · 活动 · 统计</text>
+    <text x="965" y="124" class="role">系统管理员</text>
+    <text x="965" y="159" class="sub">目录维护 · 规则 · 授权</text>
+  </g>
+  <g stroke="#85b5f3" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <path d="M211 191V229"/><path d="M588 191V229"/><path d="M965 191V229"/>
+    <path d="M588 358V396"/>
+  </g>
+  <text x="615" y="218" class="meta">HTTP / JSON</text>
+  <rect x="36" y="240" width="1104" height="108" rx="12" fill="#203f70" stroke="#6494ce" stroke-width="1.8"/>
+  <path d="M407 261V327" stroke="#5681b9" stroke-width="2"/>
+  <text x="66" y="285" class="role">Spring Boot 4</text>
+  <text x="66" y="320" class="sub">Java 21  ·  Spring Security</text>
+  <text x="448" y="285" class="role">登录身份、资源归属与社区授权校验</text>
+  <text x="448" y="320" class="sub">营养计算  /  推荐排序  /  活动报名  /  社区汇总</text>
+  <text x="615" y="385" class="meta">MyBatis-Plus</text>
+  <rect class="layer" x="36" y="407" width="1104" height="60" rx="12"/>
+  <text x="66" y="446" class="role accent">MySQL</text>
+  <text x="449" y="445" class="sub">业务记录 · 版本快照</text>
+  <text x="1106" y="445" class="meta" text-anchor="end">Flyway 结构迁移</text>
+</svg>

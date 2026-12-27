@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="38" viewBox="0 0 708 38" role="img" aria-label="Java 21, Spring Boot 4, React 19, MySQL, ECharts">
+  <g fill="#0e2344">
+    <rect width="116" height="38" rx="8"/><rect x="126" width="183" height="38" rx="8"/>
+    <rect x="319" width="133" height="38" rx="8"/><rect x="462" width="116" height="38" rx="8"/><rect x="588" width="120" height="38" rx="8"/>
+  </g>
+  <g font-family="Inter,Arial,sans-serif" font-weight="600" font-size="18" fill="#f5f9ff">
+    <text x="41" y="25">Java 21</text><text x="168" y="25">Spring Boot 4</text>
+    <text x="362" y="25">React 19</text><text x="501" y="25">MySQL</text><text x="628" y="25">ECharts</text>
+  </g>
+  <g stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#ffc778" transform="translate(12 7)">
+      <path d="M2 10H17V15Q17 20 12 20H7Q2 20 2 15ZM17 11H20A3 3 0 0 1 20 17H17M2 23H19M7 7C10 5 4 4 7 1M12 7C15 5 9 4 12 1"/>
+    </g>
+    <g stroke="#9ae5a5" transform="translate(138 7)">
+      <path d="M6 19C-1 9 7 7 13 6Q19 5 21 1C26 20 13 24 6 19ZM2 23L15 12"/>
+    </g>
+    <g stroke="#78ddff" stroke-width="1.5" transform="translate(342 19)">
+      <ellipse rx="13" ry="5"/><ellipse rx="13" ry="5" transform="rotate(60)"/><ellipse rx="13" ry="5" transform="rotate(120)"/><circle fill="#78ddff" r="1.7"/>
+    </g>
+    <g stroke="#92c3ff" transform="translate(472 7)">
+      <ellipse cx="11" cy="5" rx="9" ry="3.5"/><path d="M2 5V19C2 24 20 24 20 19V5M2 12C2 17 20 17 20 12"/>
+    </g>
+    <path stroke="#fea59b" stroke-width="4" stroke-linecap="square" d="M602 27V20M609 27V10M616 27V15"/>
+  </g>
+</svg>
